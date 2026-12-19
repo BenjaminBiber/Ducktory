@@ -1,0 +1,63 @@
+Enten:
+  01_bkg:
+  - Enten/01_bkg/00000.png
+  - Enten/01_bkg/1_labomba.png
+  - Enten/01_bkg/1_smokeyfire.png
+  - Enten/01_bkg/Bild.png
+  - Enten/01_bkg/rauschen.png
+  - Enten/01_bkg/space.png
+  02_body:
+  - Enten/02_body/00000.png
+  - Enten/02_body/1_skeleton.png
+  - Enten/02_body/Lebakas.png
+  - Enten/02_body/beer.png
+  - Enten/02_body/dino.png
+  - Enten/02_body/ghost.png
+  - Enten/02_body/gun.png
+  - Enten/02_body/hook.png
+  - Enten/02_body/knife.png
+  - Enten/02_body/mexican.png
+  - Enten/02_body/pixel.png
+  - Enten/02_body/roasted.png
+  - Enten/02_body/rubber.png
+  - Enten/02_body/sakko.png
+  - Enten/02_body/shootr.png
+  - Enten/02_body/verzerrt.png
+  03_feet:
+  - Enten/03_feet/00000.png
+  - Enten/03_feet/1_shoe.png
+  - Enten/03_feet/shoe.png
+  04_mouth:
+  - Enten/04_mouth/00000.png
+  - Enten/04_mouth/cigarette.png
+  - Enten/04_mouth/mmmhm.png
+  - Enten/04_mouth/sad.png
+  - Enten/04_mouth/vape.png
+  05_eyes:
+  - Enten/05_eyes/00000.png
+  - Enten/05_eyes/1_irritated.png
+  - Enten/05_eyes/1_sleepy.png
+  - Enten/05_eyes/L8,R1,C1,Ebene 8,visible,Normal,255.png
+  - Enten/05_eyes/dead.png
+  - Enten/05_eyes/judgemental.png
+  06_hats:
+  - Enten/06_hats/00000.png
+  - Enten/06_hats/Ente.png
+  - Enten/06_hats/L9,R1,C1,Ebene 9,visible,Normal,255.png
+  - Enten/06_hats/Zylinder.png
+  - Enten/06_hats/aluhut.png
+  - Enten/06_hats/cactus.png
+  - Enten/06_hats/flower.png
+  - Enten/06_hats/hair.png
+  - Enten/06_hats/magic.png
+  - Enten/06_hats/mexican.png
+  - Enten/06_hats/party.png
+  - Enten/06_hats/pirate.png
+  - Enten/06_hats/topf.png
+  07_Foreground:
+  - Enten/07_Foreground/1_blackhair.png
+  - Enten/07_Foreground/1_radioactive.png
+  - Enten/07_Foreground/1_sauce.png
+  - Enten/07_Foreground/1_zzz.png
+  - Enten/07_Foreground/hela.png
+  - Enten/07_Foreground/poop.png
