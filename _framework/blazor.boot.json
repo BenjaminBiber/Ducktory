@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "MeinBlazorProjekt",
   "resources": {
-    "hash": "sha256-s84Y1ttQBFu/oO0RZwPRFxiwiLIvjjeYFtqqrb3YRhs=",
+    "hash": "sha256-PKuF0QVaRrPYYFIF6DZPQMFv5aL+wCBRypV+lb5LylA=",
     "fingerprinting": {
       "Microsoft.AspNetCore.Components.bgniv4789c.wasm": "Microsoft.AspNetCore.Components.wasm",
       "Microsoft.AspNetCore.Components.Forms.p3cqorfvfs.wasm": "Microsoft.AspNetCore.Components.Forms.wasm",
@@ -48,7 +48,7 @@
       "System.Threading.2ie2xxmcel.wasm": "System.Threading.wasm",
       "System.l1ekyr7hdn.wasm": "System.wasm",
       "System.Private.CoreLib.gcccnplu8y.wasm": "System.Private.CoreLib.wasm",
-      "MeinBlazorProjekt.swelr73lem.wasm": "MeinBlazorProjekt.wasm",
+      "MeinBlazorProjekt.wp5s44rw8x.wasm": "MeinBlazorProjekt.wasm",
       "dotnet.js": "dotnet.js",
       "dotnet.native.1t8lwibe0f.js": "dotnet.native.js",
       "dotnet.runtime.33y5wagaqd.js": "dotnet.runtime.js",
@@ -119,7 +119,7 @@
       "System.Threading.Thread.f0p18ophby.wasm": "sha256-32x7XVSAl9NPyObBRGq2Xg/KVxFIkjf9DRT7cIO4qF0=",
       "System.Threading.2ie2xxmcel.wasm": "sha256-FgWJa/l3mXTGDKRiE0k9X5mWWQtuChFACLd/8GEC8RY=",
       "System.l1ekyr7hdn.wasm": "sha256-5x3GPplpN5WBojtNwBjuek2x2TSs+aU9Kqx4NhXREXU=",
-      "MeinBlazorProjekt.swelr73lem.wasm": "sha256-RNpDRAnonHehxlVWE9v9xPNIq2+KC7p5qu7cyjEQDi4="
+      "MeinBlazorProjekt.wp5s44rw8x.wasm": "sha256-9M8fGf/JGOUrzXNsiZmsJrFT1/cVIKoXPJUnF2EfAFU="
     }
   },
   "cacheBootResources": true,
